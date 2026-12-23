@@ -1,11 +1,11 @@
 # 🚀 Gradle Selenium WebDriver TestNG Example (Manual Driver Management)
 
 [![Java](https://img.shields.io/badge/Java-21-orange.svg)](https://www.oracle.com/java/)
-[![Selenium](https://img.shields.io/badge/Selenium-4.51.0-green.svg)](https://www.selenium.dev/)
+[![Selenium](https://img.shields.io/badge/Selenium-4.55.0-green.svg)](https://www.selenium.dev/)
 [![TestNG](https://img.shields.io/badge/TestNG-7.12.0-red.svg)](https://testng.org/)
 [![Gradle](https://img.shields.io/badge/Gradle-9.1.0-blue.svg)](https://gradle.org/)
 [![Allure_Framework](https://img.shields.io/badge/Allure_Framework-2.35.5-purple.svg)](https://allurereport.org/docs/)
-[![Allure_CLI](https://img.shields.io/badge/Allure_CLI-2.46.1-yellow.svg)](https://allurereport.org/docs/)
+[![Allure_CLI](https://img.shields.io/badge/Allure_CLI-2.46.2-yellow.svg)](https://allurereport.org/docs/)
 [![Owner](https://img.shields.io/badge/Owner-1.0.12-blue.svg)](http://owner.aeonbits.org/)
 [![AssertJ](https://img.shields.io/badge/AssertJ-3.27.7-orange.svg)](https://assertj.github.io/doc/)
 [![License](https://img.shields.io/badge/License-MIT-lightgrey.svg)](LICENSE)
@@ -143,27 +143,27 @@ Use this repository if you want to:
 |------------------------------------|---------|-------------------------------------------------------------------|
 | **Java**                           | 21      | Programming language                                              |
 | **Gradle**                         | 9.1.0   | Build automation                                                  |
-| **Selenium WebDriver**             | 4.51.0  | Browser automation                                                |
+| **Selenium WebDriver**             | 4.55.0  | Browser automation                                                |
 | **TestNG**                         | 7.12.0  | Testing framework                                                 |
 | **Allure Framework (Allure Java)** | 2.35.5  | Used inside tests (annotations, listeners). Produces raw results. |
-| **Allure Report CLI**              | 2.46.1  | Generates interactive HTML report from test results.              |
+| **Allure Report CLI**              | 2.46.2  | Generates interactive HTML report from test results.              |
 | **AssertJ**                        | 3.27.7  | Fluent assertions                                                 |
-| **Apache POI**                     | 5.5.1   | Excel report generation                                           |
+| **Apache POI**                     | 6.0.1   | Excel report generation                                           |
 | **OpenCSV**                        | 5.12.0  | CSV data handling                                                 |
 | **Owner**                          | 1.0.12  | Configuration management                                          |
 | **Lombok**                         | 1.18.48 | Code generation                                                   |
-| **Jackson**                        | 2.22.3  | JSON processing                                                   |
-| **SLF4J**                          | 2.0.18  | Logging API (`@Slf4j` via Lombok in all framework classes)        |
-| **Logback**                        | 1.6.5   | Logging implementation — console + `build/logs/test.log`          |
+| **Jackson**                        | 2.23.1  | JSON processing                                                   |
+| **SLF4J**                          | 2.0.20  | Logging API (`@Slf4j` via Lombok in all framework classes)        |
+| **Logback**                        | 1.6.10   | Logging implementation — console + `build/logs/test.log`          |
 | **Log4j → SLF4J bridge**           | 2.26.1  | Routes Log4j 2 API calls into SLF4J                               |
 
 ### 🔌 Gradle Plugins
 
 | Plugin                          | Version  | Purpose                                                             |
 |---------------------------------|----------|---------------------------------------------------------------------|
-| `io.qameta.allure`              | 4.3.0    | Allure reporting integration for Gradle                             |
+| `io.qameta.allure`              | 4.3.1    | Allure reporting integration for Gradle                             |
 | `org.gradle.test-retry`         | 1.6.6    | Automatically retries failed tests to handle flakiness              |
-| `com.github.ben-manes.versions` | 0.66.0   | Checks for dependency updates via `.\gradlew.bat dependencyUpdates` |
+| `com.github.ben-manes.versions` | 0.67.0   | Checks for dependency updates via `.\gradlew.bat dependencyUpdates` |
 | `java-library`                  | Built-in | Core Java project support                                           |
 | `idea`                          | Built-in | IntelliJ IDEA project file generation and integration               |
 
