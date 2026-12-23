@@ -8,7 +8,7 @@ buildscript {
         logbackVersion = "1.6.10"
         seleniumVersion = "4.55.0"
         slf4jVersion = "2.0.20"
-        testNGVersion = "7.12.0"
+        testNGVersion = "7.13.0"
         lombokVersion = "1.18.48"
     }
 }
